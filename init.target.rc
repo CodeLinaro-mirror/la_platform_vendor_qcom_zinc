@@ -91,3 +91,11 @@ service audiod /system/bin/audiod
 
 on boot
     insmod /system/lib/modules/adsprpc.ko
+
+service mdm_helper /system/bin/mdm_helper
+   onrestart setprop ro.service.mdm_helper_restarted "true"
+   disabled
+
+on property:ro.baseband=mdm
+    mkdir /data/misc/mdmhelperdata 0700
+    start mdm_helper
