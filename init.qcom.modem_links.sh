@@ -38,7 +38,7 @@ cd /firmware/image
 # Get the list of files in /firmware/image
 # for which sym links have to be created
 
-fwfiles=`ls modem* adsp* wcnss* mba*`
+fwfiles=`ls modem* adsp* wcnss* mba* rampatch* nvm_tlv*`
 
 # Check if the links with similar names
 # have been created in /system/etc/firmware
@@ -114,6 +114,26 @@ case $linksNeeded in
             ;;
          *)
             log -p w -t PIL no mba image found;;
+      esac
+
+      case `ls rampatch.img 2>/dev/null` in
+         rampatch.img)
+            cp /firmware/image/rampatch.img /system/etc/firmware/rampatch_tlv.img 2>/dev/null
+            chown system.bluetooth /system/etc/firmware/rampatch_tlv.img
+            chmod 640 /system/etc/firmware/rampatch_tlv.img
+            ;;
+         *)
+            log -p w -t BT no rampatch image found;;
+      esac
+
+      case `ls nvm_tlv.bin 2>/dev/null` in
+         nvm_tlv.bin)
+            cp /firmware/image/nvm_tlv.bin /system/etc/firmware/nvm_tlv.bin 2>/dev/null
+            chown system.bluetooth /system/etc/firmware/nvm_tlv.bin
+            chmod 640 /system/etc/firmware/nvm_tlv.bin
+            ;;
+         *)
+            log -p w -t BT no nvm_tlv binary found;;
       esac
 
       ;;
