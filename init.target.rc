@@ -34,6 +34,10 @@ on early-init
 on init
     export BOOTCLASSPATH ${BOOTCLASSPATH}:/system/framework/oem-services.jar
 
+# import cne init file
+on post-fs
+    export LD_PRELOAD /vendor/lib/libNimsWrap.so
+
 on fs
     mount_all fstab.qcom
 
