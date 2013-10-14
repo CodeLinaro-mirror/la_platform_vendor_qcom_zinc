@@ -29,11 +29,11 @@ dev.pm.dyn_samplingrate=1
 persist.demo.hdmirotationlock=false
 
 #ro.hdmi.enable=true
-#tunnel.decode=true
-#tunnel.audiovideo.decode=true
-#lpa.decode=false
-#lpa.use-stagefright=true
-#persist.speaker.prot.enable=false
+tunnel.decode=true
+tunnel.audiovideo.decode=true
+lpa.decode=false
+lpa.use-stagefright=true
+persist.speaker.prot.enable=false
 
 #
 # system props for the cne module
