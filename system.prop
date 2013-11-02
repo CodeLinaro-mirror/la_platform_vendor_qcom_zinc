@@ -97,3 +97,6 @@ persist.data.df.dev_name=rmnet_usb0
 
 # system prop for NFC DT
 ro.nfc.port=I2C
+
+##fluencetype can be "fluence" or "fluencepro" or "none"
+ro.qc.sdk.audio.fluencetype=none
