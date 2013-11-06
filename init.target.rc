@@ -156,3 +156,8 @@ service gnss-svcd /system/vendor/bin/gnss.qca1530.start.sh
    group gps system qcom_diag diag log inet net_raw
    disabled
 
+service qcamerasvr /system/bin/mm-qcamera-daemon
+    class late_start
+    user camera
+    group camera system inet input graphics
+
