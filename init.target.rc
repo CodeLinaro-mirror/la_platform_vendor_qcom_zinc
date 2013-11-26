@@ -67,6 +67,11 @@ service qrngd /system/bin/qrngd -f
    user root
    group root
 
+service qseecomd /system/bin/qseecomd
+   class core
+   user root
+   group root
+
 service mpdecision /system/bin/mpdecision --no_sleep --avg_comp
    user root
    disabled
@@ -97,3 +102,8 @@ service mdm_helper /system/bin/mdm_helper
 service mdm_launcher /system/bin/sh /init.mdm.sh
     class main
     oneshot
+
+service qcamerasvr /system/bin/mm-qcamera-daemon
+    class late_start
+    user camera
+    group camera system inet input graphics
