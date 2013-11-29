@@ -28,6 +28,9 @@ dalvik.vm.heapsize=36m
 dev.pm.dyn_samplingrate=1
 persist.demo.hdmirotationlock=false
 
+# System prop for standalone GNSS service
+persist.qca1530=detect
+
 #ro.hdmi.enable=true
 #tunnel.decode=true
 #tunnel.audiovideo.decode=true
@@ -89,7 +92,8 @@ persist.data.df.dl_mode=5
 persist.data.df.ul_mode=5
 persist.data.df.agg.dl_pkt=1
 persist.data.df.agg.dl_size=1500
-persist.data.df.mux_count=16
+persist.data.df.mux_count=8
+persist.data.df.iwlan_mux=9
 persist.data.df.dev_name=rmnet_usb0
 
 #property to enable user to access Google WFD settings
