@@ -164,6 +164,9 @@ service qcamerasvr /system/bin/mm-qcamera-daemon
     user camera
     group camera system inet input graphics
 
+on property:vold.decrypt=trigger_reset_main
+    stop gnss-svcd
+
 # When QCA1530 SoC presence detected
 on property:persist.qca1530=yes
    #gpio133 on APQ8084 CDP
