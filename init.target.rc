@@ -164,6 +164,11 @@ service qcamerasvr /system/bin/mm-qcamera-daemon
     user camera
     group camera system inet input graphics
 
+# QCA1530 SoC core detect
+service gnss-detect /system/vendor/bin/gnss.qca1530.sh detect
+   class core
+   oneshot
+
 # QCA1530 SoC late_start group trigger
 service gnss-init /system/vendor/bin/gnss.qca1530.sh init
    class late_start
@@ -196,3 +201,8 @@ service nqs /system/bin/nqs
     socket nqs_qsb_comm stream 660 system system
     user system
     group drmrpc
+
+service adsprpcd /system/bin/adsprpcd
+   class main
+   user media
+   group media
