@@ -23,7 +23,9 @@ PRODUCT_BOOT_JARS += qcmediaplayer:WfdCommon:oem-services:qcom.fmradio:org.codea
 PRODUCT_COPY_FILES += \
     device/qcom/apq8084/audio_policy.conf:system/etc/audio_policy.conf \
     device/qcom/apq8084/audio_effects.conf:system/vendor/etc/audio_effects.conf \
-    device/qcom/apq8084/mixer_paths.xml:system/etc/mixer_paths.xml
+    device/qcom/apq8084/mixer_paths.xml:system/etc/mixer_paths.xml \
+    device/qcom/apq8084/mixer_paths_i2s.xml:system/etc/mixer_paths_i2s.xml \
+    device/qcom/apq8084/audio_platform_info_i2s.xml:system/etc/audio_platform_info_i2s.xml
 
 
 # wlan driver
@@ -45,7 +47,9 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.sensor.gyroscope.xml:system/etc/permissions/android.hardware.sensor.gyroscope.xml \
     frameworks/native/data/etc/android.hardware.sensor.light.xml:system/etc/permissions/android.hardware.sensor.light.xml \
     frameworks/native/data/etc/android.hardware.sensor.proximity.xml:system/etc/permissions/android.hardware.sensor.proximity.xml \
-    frameworks/native/data/etc/android.hardware.sensor.barometer.xml:system/etc/permissions/android.hardware.sensor.barometer.xml
+    frameworks/native/data/etc/android.hardware.sensor.barometer.xml:system/etc/permissions/android.hardware.sensor.barometer.xml \
+    frameworks/native/data/etc/android.hardware.sensor.stepcounter.xml:system/etc/permissions/android.hardware.sensor.stepcounter.xml \
+    frameworks/native/data/etc/android.hardware.sensor.stepdetector.xml:system/etc/permissions/android.hardware.sensor.stepdetector.xml
 
 PRODUCT_PACKAGES += \
     wpa_supplicant_overlay.conf \
