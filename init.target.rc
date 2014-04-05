@@ -233,3 +233,10 @@ service nqs /system/bin/nqs
     socket nqs_qsb_comm stream 660 system system
     user system
     group drmrpc
+
+#Start picture quality tuning service
+service vqttoolservice /system/bin/vqttoolservice
+    class late_start
+    socket vqtss stream 0660 system system
+    user system
+    group system
