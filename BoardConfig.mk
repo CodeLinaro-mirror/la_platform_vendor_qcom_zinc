@@ -103,6 +103,12 @@ TARGET_INIT_VENDOR_LIB := libinit_msm
 
 TARGET_HW_DISK_ENCRYPTION := true
 
+# Workaround framework bluetooth dependency
+BOARD_HAVE_BLUETOOTH := true
+BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := device/generic/common/bluetooth
+
+OVERRIDE_RS_DRIVER := libRSDriver_adreno.so
+
 # Board specific SELinux policy variable definitions
 BOARD_SEPOLICY_DIRS := \
        device/qcom/common/sepolicy
@@ -110,4 +116,3 @@ BOARD_SEPOLICY_DIRS := \
 BOARD_SEPOLICY_UNION := \
        netd.te
 
-PRODUCT_BOOT_JARS := $(subst $(space),:,$(PRODUCT_BOOT_JARS))

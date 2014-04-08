@@ -1,4 +1,4 @@
-TARGET_USES_QCOM_BSP := true
+TARGET_USES_QCOM_BSP := false
 BOARD_HAVE_QCA_NFC := false
 
 ifeq ($(TARGET_USES_QCOM_BSP), true)
@@ -17,8 +17,6 @@ $(call inherit-product, device/qcom/common/common.mk)
 
 PRODUCT_NAME := apq8084
 PRODUCT_DEVICE := apq8084
-
-PRODUCT_BOOT_JARS += qcmediaplayer:WfdCommon:oem-services:org.codeaurora.Performance:security-bridge
 
 # Audio configuration file
 PRODUCT_COPY_FILES += \
@@ -43,7 +41,6 @@ PRODUCT_PACKAGES += \
 
 # Feature definition files for apq8084
 PRODUCT_COPY_FILES += \
-    system/bluetooth/data/main.le.conf:system/etc/bluetooth/main.conf \
     frameworks/native/data/etc/android.hardware.sensor.accelerometer.xml:system/etc/permissions/android.hardware.sensor.accelerometer.xml \
     frameworks/native/data/etc/android.hardware.sensor.compass.xml:system/etc/permissions/android.hardware.sensor.compass.xml \
     frameworks/native/data/etc/android.hardware.sensor.gyroscope.xml:system/etc/permissions/android.hardware.sensor.gyroscope.xml \
