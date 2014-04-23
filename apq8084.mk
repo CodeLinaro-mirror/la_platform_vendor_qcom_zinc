@@ -26,6 +26,9 @@ PRODUCT_COPY_FILES += \
     device/qcom/apq8084/audio_effects.conf:system/vendor/etc/audio_effects.conf \
     device/qcom/apq8084/mixer_paths.xml:system/etc/mixer_paths.xml
 
+# Listen configuration file
+PRODUCT_COPY_FILES += \
+    device/qcom/apq8084/listen_platform_info.xml:system/etc/listen_platform_info.xml
 
 # wlan driver
 PRODUCT_COPY_FILES += \
