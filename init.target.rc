@@ -263,3 +263,8 @@ service vqttoolservice /system/bin/vqttoolservice
     socket vqtss stream 0660 system system
     user system
     group system
+
+service adsprpcd /system/bin/adsprpcd
+   class main
+   user media
+   group media
