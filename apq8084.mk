@@ -51,6 +51,7 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.sensor.stepdetector.xml:system/etc/permissions/android.hardware.sensor.stepdetector.xml
 
 PRODUCT_PACKAGES += \
+    wpa_supplicant \
     wpa_supplicant_overlay.conf \
     p2p_supplicant_overlay.conf
 
