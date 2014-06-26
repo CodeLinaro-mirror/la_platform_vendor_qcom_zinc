@@ -191,6 +191,11 @@
     <ctl name="MultiMedia1 Mixer SLIM_6_TX" value="0" />
     <ctl name="MultiMedia8 Mixer SLIM_6_TX" value="0" />
 
+    <!-- Incall Music -->
+    <ctl name="SLIMBUS_6_RX Audio Mixer MultiMedia2" value="0" />
+    <ctl name="SLIMBUS_4_RX Audio Mixer MultiMedia9" value="0" />
+    <!-- Incall Music End -->
+
     <!-- Voice -->
     <ctl name="STUB_RX Mixer Voice Stub" value="0" />
     <ctl name="Voice Stub Tx Mixer STUB_TX_HL" value="0" />
@@ -1066,6 +1071,46 @@
 
     <path name="incall-rec-uplink-and-downlink-compress usb-headset-mic">
         <path name="incall-rec-uplink-and-downlink-compress" />
+    </path>
+
+    <path name="incall_music_uplink">
+        <ctl name="SLIMBUS_6_RX Audio Mixer MultiMedia2" value="1" />
+    </path>
+
+    <path name="incall_music_uplink bt-sco">
+        <path name="incall_music_uplink" />
+    </path>
+
+    <path name="incall_music_uplink bt-sco-wb">
+        <path name="incall_music_uplink" />
+    </path>
+
+    <path name="incall_music_uplink usb-headphones">
+        <path name="incall_music_uplink" />
+    </path>
+
+    <path name="incall_music_uplink hdmi">
+        <path name="incall_music_uplink" />
+    </path>
+
+    <path name="incall_music_uplink2">
+        <ctl name="SLIMBUS_4_RX Audio Mixer MultiMedia9" value="1" />
+    </path>
+
+    <path name="incall_music_uplink2 bt-sco">
+        <path name="incall_music_uplink2" />
+    </path>
+
+    <path name="incall_music_uplink2 bt-sco-wb">
+        <path name="incall_music_uplink2" />
+    </path>
+
+    <path name="incall_music_uplink2 usb-headphones">
+        <path name="incall_music_uplink2" />
+    </path>
+
+    <path name="incall_music_uplink2 hdmi">
+        <path name="incall_music_uplink2" />
     </path>
 
     <path name="hfp-sco">
