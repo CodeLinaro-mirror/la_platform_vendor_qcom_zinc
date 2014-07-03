@@ -277,3 +277,10 @@ service vqttoolservice /system/bin/vqttoolservice
     socket vqtss stream 0660 system system
     user system
     group system
+
+# Start gamepad-mapper service
+service gamepadmapperd /system/vendor/bin/gamepadmapperdaemon
+    class late_start
+    user system
+    group system input
+
