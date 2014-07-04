@@ -66,6 +66,12 @@ on property:persist.usb.chgdisabled=1
 on property:persist.usb.chgdisabled=0
     write /sys/class/power_supply/battery/charging_enabled 1
 
+service qfipsverify /system/bin/qfipsverify
+   class main
+   user root
+   group root
+   oneshot
+
 service qrngd /system/bin/qrngd -f
    class main
    user root
