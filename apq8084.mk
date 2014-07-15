@@ -1,10 +1,7 @@
 TARGET_USES_QCOM_BSP := false
 BOARD_HAVE_QCA_NFC := false
 
-ifeq ($(TARGET_USES_QCOM_BSP), true)
-# Add QC Video Enhancements flag
 TARGET_ENABLE_QC_AV_ENHANCEMENTS := true
-endif #TARGET_USES_QCOM_BSP
 
 # media_profiles and media_codecs xmls for 8084
 ifeq ($(TARGET_ENABLE_QC_AV_ENHANCEMENTS), true)
