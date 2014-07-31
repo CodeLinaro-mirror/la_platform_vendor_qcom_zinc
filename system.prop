@@ -19,6 +19,9 @@ DEVICE_PROVISIONED=1
 # Start in cdma mode
 ro.telephony.default_network=5
 
+# Disable airplane mode shutdown feature
+persist.radio.apm_mdm_not_pwdn=1
+
 debug.sf.hw=0
 debug.egl.hw=0
 #debug.composition.type=c2d
