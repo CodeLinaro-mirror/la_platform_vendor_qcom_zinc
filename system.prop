@@ -52,6 +52,9 @@ mm.enable.smoothstreaming=true
 mm.enable.qcom_parser=3183219
 persist.mm.enable.prefetch=true
 
+# Default to AwesomePlayer
+media.stagefright.use-awesome=true
+
 #
 # system props for the data modules
 #
