@@ -173,6 +173,8 @@ service imsdatadaemon /system/bin/imsdatadaemon
 service mdm_helper /system/bin/mdm_helper
     class core
     onrestart setprop ro.service.mdm_helper_restarted "true"
+    user root
+    group root system
     disabled
 
 service mdm_helper_proxy /system/bin/mdm_helper_proxy
