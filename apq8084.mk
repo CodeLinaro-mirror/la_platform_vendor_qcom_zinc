@@ -15,6 +15,8 @@ $(call inherit-product, device/qcom/common/common.mk)
 PRODUCT_NAME := apq8084
 PRODUCT_DEVICE := apq8084
 
+PRODUCT_BOOT_JARS += qcmediaplayer
+
 PRODUCT_BOOT_JARS += WfdCommon
 
 # Audio configuration file
