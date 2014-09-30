@@ -84,9 +84,9 @@ if [ ! -e $trigger_file ]; then
    ln -s $mixer_dir/mixer_paths_"$type".xml $mixer_dir/mixer_paths.xml
 
    # The USF based calculators have system permissions
-   chown system $dir0/*
-   chown system $dir0/*/*
-   chown system $dir0/*/*/*
+   chown -h system $dir0/*
+   chown -h system $dir0/*/*
+   chown -h system $dir0/*/*/*
 fi
 
-chown system /dev/usf1
+chown -h system /dev/usf1
