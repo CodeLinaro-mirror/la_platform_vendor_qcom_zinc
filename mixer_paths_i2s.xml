@@ -95,15 +95,15 @@
 
     <!-- These are audio route (FE to BE) specific mixer settings -->
     <path name="deep-buffer-playback">
-        <ctl name="AUX_PCM_RX Audio Mixer MultiMedia1" value="1" />
+        <ctl name="SEC_AUX_PCM_RX Audio Mixer MultiMedia1" value="1" />
     </path>
 
     <path name="low-latency-playback">
-        <ctl name="AUX_PCM_RX Audio Mixer MultiMedia5" value="1" />
+        <ctl name="SEC_AUX_PCM_RX Audio Mixer MultiMedia5" value="1" />
     </path>
 
     <path name="compress-offload-playback">
-        <ctl name="AUX_PCM_RX Audio Mixer MultiMedia4" value="1" />
+        <ctl name="SEC_AUX_PCM_RX Audio Mixer MultiMedia4" value="1" />
     </path>
 
     <path name="audio-record">
@@ -114,13 +114,16 @@
         <ctl name="MultiMedia8 Mixer AUX_PCM_UL_TX" value="1" />
     </path>
 
+   <path name="voice-afe-loopback">
+        <ctl name="QUAT_MI2S_RX Port Mixer PRI_MI2S_TX" value="1" />
+        <ctl name="PRI_MI2S_RX Port Mixer QUAT_MI2S_TX" value="1" />
+   </path>
+
     <path name="voice-call">
         <ctl name="Voice Stub Tx Mixer PRI_MI2S_TX" value="1" />
         <ctl name="QUAT_MI2S_RX_Voice Mixer Voice Stub" value="1" />
         <ctl name="Voice Stub Tx Mixer QUAT_MI2S_TX" value="1" />
         <ctl name="PRI_MI2S_RX_Voice Mixer Voice Stub" value="1" />
-        <ctl name="QUAT_MI2S_RX Port Mixer PRI_MI2S_TX" value="1" />
-        <ctl name="PRI_MI2S_RX Port Mixer QUAT_MI2S_TX" value="1" />
     </path>
 
     <path name="volte-call">
@@ -128,8 +131,6 @@
         <ctl name="QUAT_MI2S_RX_Voice Mixer VoLTE Stub" value="1" />
         <ctl name="VoLTE Stub Tx Mixer QUAT_MI2S_TX" value="1" />
         <ctl name="PRI_MI2S_RX_Voice Mixer VoLTE Stub" value="1" />
-        <ctl name="QUAT_MI2S_RX Port Mixer PRI_MI2S_TX" value="1" />
-        <ctl name="PRI_MI2S_RX Port Mixer QUAT_MI2S_TX" value="1" />
     </path>
 
     <path name="voice2-call">
@@ -137,8 +138,6 @@
         <ctl name="QUAT_MI2S_RX_Voice Mixer Voice2 Stub" value="1" />
         <ctl name="Voice2 Stub Tx Mixer QUAT_MI2S_TX" value="1" />
         <ctl name="PRI_MI2S_RX_Voice Mixer Voice2 Stub" value="1" />
-        <ctl name="QUAT_MI2S_RX Port Mixer PRI_MI2S_TX" value="1" />
-        <ctl name="PRI_MI2S_RX Port Mixer QUAT_MI2S_TX" value="1" />
     </path>
 
     <!-- These are actual sound device specific mixer settings -->
@@ -249,6 +248,7 @@
     <path name="voice-headphones">
         <path name="sidetone-headphones" />
         <path name="headphones" />
+        <path name="voice-afe-loopback" />
     </path>
 
     <path name="voice-headset-mic">
