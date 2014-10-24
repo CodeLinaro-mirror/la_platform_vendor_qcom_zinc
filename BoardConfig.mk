@@ -87,6 +87,9 @@ ADD_RADIO_FILES ?= false
 # Added to indicate that protobuf-c is supported in this build
 PROTOBUF_SUPPORTED := true
 
+# System Health Monitor is not supported in this build
+SYS_HEALTH_MON_STATUS := false
+
 TARGET_USE_QCOM_BIONIC_OPTIMIZATION := true
 TARGET_USE_KRAIT_BIONIC_OPTIMIZATION := true
 TARGET_USE_KRAIT_PLD_SET := true
