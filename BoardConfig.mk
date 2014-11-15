@@ -112,11 +112,3 @@ BOARD_HAVE_BLUETOOTH := true
 BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := device/generic/common/bluetooth
 
 OVERRIDE_RS_DRIVER := libRSDriver_adreno.so
-
-# Board specific SELinux policy variable definitions
-BOARD_SEPOLICY_DIRS := \
-       device/qcom/common/sepolicy
-
-BOARD_SEPOLICY_UNION := \
-       netd.te
-
