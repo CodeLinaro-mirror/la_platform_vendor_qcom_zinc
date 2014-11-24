@@ -21,6 +21,8 @@ PRODUCT_BOOT_JARS += WfdCommon
 
 PRODUCT_BOOT_JARS += tcmiface
 
+PRODUCT_BOOT_JARS += org.codeaurora.Performance
+
 # Audio configuration file
 PRODUCT_COPY_FILES += \
     device/qcom/apq8084/audio_policy.conf:system/etc/audio_policy.conf \
