@@ -80,6 +80,9 @@ bt.max.hfpclient.connections=1
 # System property for cabl
 ro.qualcomm.cabl=1
 
+# Enable single pipe scaling based off libscale
+debug.enable.sglscale=1
+
 #
 # System props for telephony
 # System prop to turn on CdmaLTEPhone always
