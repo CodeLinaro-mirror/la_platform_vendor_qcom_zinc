@@ -15,16 +15,16 @@ $(call inherit-product, device/qcom/common/common.mk)
 PRODUCT_NAME := apq8084
 PRODUCT_DEVICE := apq8084
 
-PRODUCT_BOOT_JARS += qcmediaplayer
+#PRODUCT_BOOT_JARS += qcmediaplayer
 
-PRODUCT_BOOT_JARS += tcmiface
+#PRODUCT_BOOT_JARS += tcmiface
 
-PRODUCT_BOOT_JARS += org.codeaurora.Performance
+#PRODUCT_BOOT_JARS += org.codeaurora.Performance
 
-ifneq ($(strip $(QCPATH)),)
-PRODUCT_BOOT_JARS += WfdCommon
-PRODUCT_BOOT_JARS += oem-services
-endif
+#ifneq ($(strip $(QCPATH)),)
+#PRODUCT_BOOT_JARS += WfdCommon
+#PRODUCT_BOOT_JARS += oem-services
+#endif
 
 # Audio configuration file
 PRODUCT_COPY_FILES += \
