@@ -16,7 +16,7 @@ TARGET_KERNEL_CROSS_COMPILE_PREFIX := arm-linux-androideabi-
 #OVERRIDE_RS_DRIVER := libRSDriver_adreno.so
 
 BOARD_USES_GENERIC_AUDIO := true
-USE_CAMERA_STUB := true
+USE_CAMERA_STUB := false
 
 # Compile with msm kernel
 TARGET_COMPILE_WITH_MSM_KERNEL := true
