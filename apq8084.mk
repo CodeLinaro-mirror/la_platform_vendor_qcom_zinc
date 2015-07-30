@@ -17,8 +17,8 @@ PRODUCT_DEVICE := apq8084
 
 #PRODUCT_BOOT_JARS += qcmediaplayer
 
-#PRODUCT_BOOT_JARS += tcmiface
-
+PRODUCT_BOOT_JARS += tcmiface
+PRODUCT_BOOT_JARS += com.qti.dpmframework
 #PRODUCT_BOOT_JARS += org.codeaurora.Performance
 
 #ifneq ($(strip $(QCPATH)),)
