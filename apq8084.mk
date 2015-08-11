@@ -18,13 +18,14 @@ PRODUCT_DEVICE := apq8084
 #PRODUCT_BOOT_JARS += qcmediaplayer
 
 PRODUCT_BOOT_JARS += tcmiface
-PRODUCT_BOOT_JARS += com.qti.dpmframework
 #PRODUCT_BOOT_JARS += org.codeaurora.Performance
 
-#ifneq ($(strip $(QCPATH)),)
+ifneq ($(strip $(QCPATH)),)
 #PRODUCT_BOOT_JARS += WfdCommon
 #PRODUCT_BOOT_JARS += oem-services
-#endif
+PRODUCT_BOOT_JARS += com.qti.dpmframework
+PRODUCT_BOOT_JARS += dpmapi
+endif
 
 # Audio configuration file
 PRODUCT_COPY_FILES += \
