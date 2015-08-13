@@ -32,8 +32,7 @@ on early-init
     symlink /data/tombstones /tombstones
 
 on fs
-    wait /dev/block/platform/msm_sdcc.1/mmcblk0
-    symlink /dev/block/platform/msm_sdcc.1 /dev/block/bootdevice
+    wait /dev/block/bootdevice
     mount_all fstab.qcom
 
     # Keeping following partitions outside fstab file. As user may not have
