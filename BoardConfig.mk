@@ -6,9 +6,7 @@
 ifeq ($(TARGET_ARCH),)
 TARGET_ARCH := arm
 endif
-TARGET_KERNEL_ARCH := arm
 
-TARGET_COMPILE_WITH_MSM_KERNEL := true
 TARGET_KERNEL_APPEND_DTB := true
 
 # Enables Adreno RS driver
