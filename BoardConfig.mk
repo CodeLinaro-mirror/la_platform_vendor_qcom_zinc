@@ -119,4 +119,4 @@ TARGET_HW_DISK_ENCRYPTION := false
 
 # Workaround framework bluetooth dependency
 BOARD_HAVE_BLUETOOTH := true
-BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := device/generic/common/bluetooth
+BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := device/qcom/common
